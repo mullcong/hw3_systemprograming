@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     "/Users/mullcong/시스템프로그래밍/hw3"
+relocations:     []
+...
